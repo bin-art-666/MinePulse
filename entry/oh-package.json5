@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Mine Pulse HarmonyOS minesweeper game.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}

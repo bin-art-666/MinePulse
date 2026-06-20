@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Mine Pulse 扫雷小游戏"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Mine Pulse 雷影脉冲"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Mine Pulse"
+    }
+  ]
+}

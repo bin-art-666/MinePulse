@@ -1,0 +1,7 @@
+{
+  "layered-image":
+  {
+    "background" : "$media:mine_pulse_icon",
+    "foreground" : "$media:foreground"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/DifficultyPage",
+    "pages/GamePage",
+    "pages/RankPage",
+    "pages/SettingPage",
+    "pages/AboutPage"
+  ]
+}
